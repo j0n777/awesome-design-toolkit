@@ -1,0 +1,302 @@
+[
+  {
+    "repo": "motiondivision/motion",
+    "pick": "Motion",
+    "need": { "en": "Transition, gesture, animated layout or exit animation in React", "pt": "Transição, gesto, layout animado ou saída de elemento em React" },
+    "why_not": { "en": "The effect can be done in plain CSS.", "pt": "O efeito sai em CSS puro." }
+  },
+  {
+    "repo": "juliangarnier/anime",
+    "pick": "Anime.js",
+    "need": { "en": "Timeline, stagger, SVG, text or scroll animation, outside React", "pt": "Linha do tempo, stagger, SVG, texto ou scroll, fora de React" },
+    "why_not": { "en": "The project already has Motion.", "pt": "O projeto já tem Motion." }
+  },
+  {
+    "repo": "franciscop/ola",
+    "pick": "Ola",
+    "need": { "en": "A value that follows another smoothly (cursor, counter, camera)", "pt": "Um valor que segue outro suavemente (cursor, contador, câmera)" },
+    "why_not": { "en": "You need named easing or a sequence.", "pt": "Precisa de easing nomeado ou sequência." }
+  },
+  {
+    "repo": "jeremyckahn/shifty",
+    "pick": "Shifty",
+    "need": { "en": "A tween with playback control (pause, rewind, seek) and no DOM", "pt": "Tween com controle de reprodução (pausar, voltar, buscar) sem DOM" },
+    "why_not": { "en": "You only animate page elements.", "pt": "Só anima elementos de página." }
+  },
+  {
+    "repo": "CreateJS/TweenJS",
+    "pick": "TweenJS",
+    "need": { "en": "Keep legacy CreateJS code running", "pt": "Manter código legado CreateJS" },
+    "why_not": { "en": "Any new project: the latest commit read was from 2021.", "pt": "Qualquer projeto novo: o último commit lido era de 2021." }
+  },
+  {
+    "repo": "remotion-dev/skills",
+    "pick": "Remotion",
+    "need": { "en": "MP4 video from React (reels, ads, captions, data-driven clips)", "pt": "Vídeo MP4 a partir de React (reels, anúncios, legendas, dados)" },
+    "why_not": { "en": "You have not read its licence yet: it has its own terms and sells licences.", "pt": "Você ainda não leu a licença: tem termos próprios e vende licenças." }
+  },
+  {
+    "repo": "motion-canvas/motion-canvas",
+    "pick": "Motion Canvas",
+    "need": { "en": "An explainer with synced narration, in TypeScript", "pt": "Explainer com narração sincronizada, em TypeScript" },
+    "why_not": { "en": "You need React components or cloud rendering.", "pt": "Precisa de componentes React ou de render em nuvem." }
+  },
+  {
+    "repo": "ManimCommunity/manim",
+    "pick": "Manim",
+    "need": { "en": "Mathematical or teaching animation (formulas, graphs, geometry)", "pt": "Animação matemática ou didática (fórmulas, gráficos, geometria)" },
+    "why_not": { "en": "The environment only runs Node.", "pt": "O ambiente só roda Node." }
+  },
+  {
+    "repo": "jonobr1/two.js",
+    "pick": "Two.js",
+    "need": { "en": "2D vector drawn in code, with the same API on SVG, canvas or WebGL", "pt": "Vetor 2D desenhado por código, SVG, canvas ou WebGL com a mesma API" },
+    "why_not": { "en": "You need dragging, events and layers: use Konva.", "pt": "Precisa de arrastar, eventos e camadas: use Konva." }
+  },
+  {
+    "repo": "konvajs/konva",
+    "pick": "Konva",
+    "need": { "en": "Interactive 2D canvas: dragging, selection, layers, an editor", "pt": "Canvas 2D interativo: arrastar, selecionar, camadas, editor" },
+    "why_not": { "en": "The scene is only decorative.", "pt": "A cena é só decorativa." }
+  },
+  {
+    "repo": "airbnb/lottie-web",
+    "pick": "Lottie Web",
+    "need": { "en": "A ready-made After Effects animation (JSON)", "pt": "Animação pronta vinda do After Effects (JSON)" },
+    "why_not": { "en": "CSS or SVG can do it: the player adds weight.", "pt": "Dá para fazer em CSS ou SVG: o player pesa." }
+  },
+  {
+    "repo": "mattdesl/gifenc",
+    "pick": "gifenc",
+    "need": { "en": "Export a GIF in the browser or in Node", "pt": "Exportar GIF no navegador ou em Node" },
+    "why_not": { "en": "The destination accepts video: MP4 is smaller and better.", "pt": "O destino aceita vídeo: MP4 é menor e melhor." }
+  },
+  {
+    "repo": "mrdoob/three.js",
+    "pick": "Three.js",
+    "need": { "en": "A 3D scene on the web, an interactive background, an extruded logo", "pt": "Cena 3D na web, fundo interativo, logotipo extrudado" },
+    "why_not": { "en": "It is a 2D effect that CSS or canvas can do.", "pt": "É um efeito 2D que CSS ou canvas resolvem." }
+  },
+  {
+    "repo": "BabylonJS/Babylon.js",
+    "pick": "Babylon.js",
+    "need": { "en": "3D with a full engine: physics, GUI, inspector, XR", "pt": "3D com motor completo: física, GUI, inspetor, XR" },
+    "why_not": { "en": "A content page: it is heavy for a background.", "pt": "Página de conteúdo: é pesado para um fundo." }
+  },
+  {
+    "repo": "lume/lume",
+    "pick": "LUME",
+    "need": { "en": "Declarative 3D in HTML elements", "pt": "3D declarativo em elementos HTML" },
+    "why_not": { "en": "Production: it was an alpha release when read.", "pt": "Produção: estava em versão alfa quando foi lido." }
+  },
+  {
+    "repo": "drawcall/Proton",
+    "pick": "Proton (2D) or your own system in Three.js",
+    "need": { "en": "Particles: emitters, behaviours, zones", "pt": "Partículas: emissores, comportamentos, zonas" },
+    "why_not": { "en": "You need only a few dozen points: do them by hand.", "pt": "São poucas dezenas de pontos: faça à mão." }
+  },
+  {
+    "repo": "godotengine/godot",
+    "pick": "Godot",
+    "need": { "en": "A game or an interactive scene exported to web or desktop", "pt": "Jogo ou cena interativa exportada para web ou desktop" },
+    "why_not": { "en": "A website or a video: it is an engine, not a library.", "pt": "Site ou vídeo: é um motor, não uma biblioteca." }
+  },
+  {
+    "repo": "blender/blender",
+    "pick": "Blender (Python bpy, headless)",
+    "need": { "en": "A skeletal character, or 3D for rendering or glTF export", "pt": "Personagem com esqueleto, ou 3D para render ou exportação glTF" },
+    "why_not": { "en": "A simple shape you can build in code.", "pt": "Forma simples que se constrói em código." }
+  },
+  {
+    "repo": "heygen-com/hyperframes",
+    "pick": "HyperFrames",
+    "need": { "en": "Video rendered from plain HTML, CSS and JavaScript, driven by an agent or a CLI", "pt": "Vídeo renderizado a partir de HTML, CSS e JavaScript puros, conduzido por agente ou linha de comando" },
+    "why_not": { "en": "You want React components as the source: that is Remotion's model.", "pt": "Quer componentes React como fonte: esse é o modelo do Remotion." }
+  },
+  {
+    "repo": "bangtutorial/bang-motion",
+    "pick": "Bang Motion",
+    "need": { "en": "An opener, promo or explainer as one self-contained HTML page that plays like a video", "pt": "Abertura, promo ou explainer em uma página HTML autossuficiente que toca como vídeo" },
+    "why_not": { "en": "You need a render pipeline that does not rely on a browser and a CDN.", "pt": "Precisa de um pipeline de render que não dependa de navegador e de CDN." }
+  },
+  {
+    "repo": "excalidraw/excalidraw",
+    "pick": "Excalidraw",
+    "need": { "en": "Sketch a flow, wireframe or diagram by hand", "pt": "Rascunhar fluxo, wireframe ou diagrama à mão" },
+    "why_not": { "en": "The diagram goes on the final page: draw it in SVG.", "pt": "O diagrama vai para a página final: desenhe em SVG." }
+  },
+  {
+    "repo": "GrapesJS/grapesjs",
+    "pick": "GrapesJS",
+    "need": { "en": "A visual page editor inside your product (drag blocks)", "pt": "Editor visual de página dentro do produto (arrastar blocos)" },
+    "why_not": { "en": "The page is yours and rarely changes: write the HTML.", "pt": "A página é sua e muda pouco: escreva o HTML." }
+  },
+  {
+    "repo": "style-dictionary/style-dictionary",
+    "pick": "Style Dictionary",
+    "need": { "en": "One source of colours, type and spacing for web, app and video", "pt": "Uma fonte única de cores, tipos e espaços para web, app e vídeo" },
+    "why_not": { "en": "A single project with variables in the CSS.", "pt": "Um projeto só, com as variáveis no CSS." }
+  },
+  {
+    "repo": "unocss/unocss",
+    "pick": "UnoCSS",
+    "need": { "en": "On-demand utility classes outside Tailwind", "pt": "Classes utilitárias sob demanda fora do Tailwind" },
+    "why_not": { "en": "The project already uses Tailwind.", "pt": "O projeto já usa Tailwind." }
+  },
+  {
+    "repo": "mantinedev/mantine",
+    "pick": "Mantine",
+    "need": { "en": "Ready-made styled components for an internal panel", "pt": "Componentes prontos e com visual, para painel interno" },
+    "why_not": { "en": "A public site with its own identity.", "pt": "Site público com identidade própria." }
+  },
+  {
+    "repo": "chakra-ui/chakra-ui",
+    "pick": "Chakra UI",
+    "need": { "en": "Accessible components with their own style system", "pt": "Componentes acessíveis com sistema de estilo próprio" },
+    "why_not": { "en": "The project uses Tailwind: that is two style systems.", "pt": "O projeto usa Tailwind: são dois sistemas de estilo." }
+  },
+  {
+    "repo": "adobe/react-spectrum",
+    "pick": "React Aria (react-aria-components)",
+    "need": { "en": "Full accessible behaviour (keyboard, screen reader, touch) for components you design", "pt": "Comportamento acessível completo (teclado, leitor de tela, toque) em componente desenhado por você" },
+    "why_not": { "en": "The Radix-based components you already have cover it.", "pt": "Os componentes baseados em Radix que você já tem cobrem o caso." }
+  },
+  {
+    "repo": "mui/base-ui",
+    "pick": "Base UI",
+    "need": { "en": "Unstyled parts to build your own system", "pt": "Peças sem estilo para montar o próprio sistema" },
+    "why_not": { "en": "Same reason: do not mix it with Radix in one project.", "pt": "Mesmo motivo: não misture com Radix no mesmo projeto." }
+  },
+  {
+    "repo": "saadeghi/daisyui",
+    "pick": "daisyUI",
+    "need": { "en": "Themes switched by class on Tailwind, with no JavaScript", "pt": "Temas trocáveis por classe sobre Tailwind, sem JavaScript" },
+    "why_not": { "en": "The project already has its own components.", "pt": "O projeto já tem componentes próprios." }
+  },
+  {
+    "repo": "react-hook-form/react-hook-form",
+    "pick": "React Hook Form",
+    "need": { "en": "A form with per-field validation and little re-rendering", "pt": "Formulário com validação por campo e pouco re-render" },
+    "why_not": { "en": "A two-field form: native state and validation are enough.", "pt": "Formulário de dois campos: estado e validação nativa bastam." }
+  },
+  {
+    "repo": "TanStack/table",
+    "pick": "TanStack Table",
+    "need": { "en": "A table with sort, filter, group and pagination", "pt": "Tabela com ordenar, filtrar, agrupar e paginar" },
+    "why_not": { "en": "A small, fixed table: use <table>.", "pt": "Tabela pequena e fixa: use <table>." }
+  },
+  {
+    "repo": "TanStack/virtual",
+    "pick": "TanStack Virtual",
+    "need": { "en": "A list or grid with thousands of rows", "pt": "Lista ou grade com milhares de linhas" },
+    "why_not": { "en": "Fewer than a few hundred items: do not virtualise.", "pt": "Menos de umas centenas de itens: não virtualize." }
+  },
+  {
+    "repo": "transloadit/uppy",
+    "pick": "Uppy",
+    "need": { "en": "Large, resumable uploads from several sources", "pt": "Envio de arquivo grande, retomável, com várias origens" },
+    "why_not": { "en": "One small file: use <input type=\"file\">.", "pt": "Um arquivo pequeno: use <input type=\"file\">." }
+  },
+  {
+    "repo": "emilkowalski/vaul",
+    "pick": "Vaul",
+    "need": { "en": "A drawer you drag from the bottom, on phones", "pt": "Gaveta que se arrasta de baixo, no celular" },
+    "why_not": { "en": "A new project that does not already use it: the repository is unmaintained.", "pt": "Projeto novo que ainda não a usa: o repositório está sem manutenção." }
+  },
+  {
+    "repo": "nolimits4web/swiper",
+    "pick": "Swiper",
+    "need": { "en": "A touch carousel with many features", "pt": "Carrossel por toque com muitos recursos" },
+    "why_not": { "en": "The project already has a carousel, or CSS scroll-snap is enough.", "pt": "O projeto já tem carrossel, ou scroll-snap em CSS resolve." }
+  },
+  {
+    "repo": "pmndrs/react-spring",
+    "pick": "React Spring",
+    "need": { "en": "Spring-physics animation in React", "pt": "Animação por física de mola em React" },
+    "why_not": { "en": "The project already has Motion, which also does springs.", "pt": "O projeto já tem Motion, que também faz mola." }
+  },
+  {
+    "repo": "phosphor-icons/core",
+    "pick": "Phosphor",
+    "need": { "en": "One icon set, in six weights", "pt": "Um conjunto único de ícones, em seis pesos" },
+    "why_not": { "en": "The project already uses another set: do not mix two.", "pt": "O projeto já usa outro conjunto: não misture dois." }
+  },
+  {
+    "repo": "ueberdosis/tiptap",
+    "pick": "Tiptap",
+    "need": { "en": "A rich text editor (bold, lists, mentions, collaboration)", "pt": "Editor de texto rico (negrito, listas, menções, colaboração)" },
+    "why_not": { "en": "A plain text field or plain Markdown.", "pt": "Campo de texto simples ou Markdown puro." }
+  },
+  {
+    "repo": "xyflow/xyflow",
+    "pick": "React Flow (@xyflow/react)",
+    "need": { "en": "A graph of draggable nodes: flows, automations, mind maps", "pt": "Grafo de nós arrastáveis: fluxos, automações, mapas mentais" },
+    "why_not": { "en": "A diagram that does not move: use SVG.", "pt": "Diagrama parado: use SVG." }
+  },
+  {
+    "repo": "testing-library/react-testing-library",
+    "pick": "Testing Library",
+    "need": { "en": "Test a screen by what the user sees and clicks", "pt": "Testar a tela pelo que o usuário vê e clica" },
+    "why_not": { "en": "An end-to-end flow in a real browser: use Playwright.", "pt": "Fluxo de ponta a ponta no navegador: use Playwright." }
+  },
+  {
+    "repo": "GoogleChrome/lighthouse",
+    "pick": "Lighthouse",
+    "need": { "en": "Measure speed, accessibility and best practices of a page", "pt": "Medir velocidade, acessibilidade e boas práticas de uma página" },
+    "why_not": { "en": "It is your only proof: it measures one lab load.", "pt": "É a sua única prova: ele mede uma carga em laboratório." }
+  },
+  {
+    "repo": "shadcn-ui/ui",
+    "pick": "shadcn/ui",
+    "need": { "en": "Components copied into your project that you then own", "pt": "Componentes copiados para o seu projeto, dos quais você passa a ser dono" },
+    "why_not": { "en": "You want a versioned package you update with a package manager.", "pt": "Quer um pacote versionado que se atualiza pelo gerenciador de pacotes." }
+  },
+  {
+    "repo": "refinedev/refine",
+    "pick": "Refine",
+    "need": { "en": "An admin panel or internal tool with auth, access control and data providers", "pt": "Painel administrativo ou ferramenta interna com autenticação, controle de acesso e provedores de dados" },
+    "why_not": { "en": "A marketing site, or one screen with a few charts.", "pt": "Site institucional, ou uma tela com alguns gráficos." }
+  },
+  {
+    "repo": "tremorlabs/tremor",
+    "pick": "Tremor",
+    "need": { "en": "Copy-and-paste chart and dashboard components on Tailwind", "pt": "Componentes de gráfico e dashboard de copiar e colar sobre Tailwind" },
+    "why_not": { "en": "The project has no Tailwind, or you need an actively updated library.", "pt": "O projeto não tem Tailwind, ou você precisa de uma biblioteca com atualização ativa." }
+  },
+  {
+    "repo": "fatihaydost/brand-identity-skill",
+    "pick": "brand-identity",
+    "need": { "en": "A logo, type and palette designed and measured together, with a guidelines kit", "pt": "Logo, tipografia e paleta desenhados e medidos juntos, com kit de guia de marca" },
+    "why_not": { "en": "The brand already exists.", "pt": "A marca já existe." }
+  },
+  {
+    "repo": "enesozturk/dimensional-drawing",
+    "pick": "dimensional-drawing",
+    "need": { "en": "A one-sheet spec drawing of a UI component", "pt": "Uma folha de especificação técnica de um componente de interface" },
+    "why_not": { "en": "The spec needs colour or content: the drawing is gray and shows architecture only.", "pt": "A especificação precisa de cor ou conteúdo: o desenho é cinza e mostra só a arquitetura." }
+  },
+  {
+    "repo": "benjitaylor/skills",
+    "pick": "Stageshow",
+    "need": { "en": "A faux product UI, still or with an animated cursor, for a feature card or hero", "pt": "Interface de produto falsa, parada ou com cursor animado, para card de recurso ou hero" },
+    "why_not": { "en": "The page must show real screenshots.", "pt": "A página precisa mostrar capturas reais." }
+  },
+  {
+    "repo": "miqdadbadjuber/anti-slop",
+    "pick": "antislop",
+    "need": { "en": "A filter that stops generic UI, copy and code from an agent", "pt": "Um filtro que barra interface, texto e código genéricos de um agente" },
+    "why_not": { "en": "You want a visual direction: it prescribes none.", "pt": "Quer uma direção visual: ele não prescreve nenhuma." }
+  },
+  {
+    "repo": "Leonxlnx/taste-skill",
+    "pick": "Taste Skill",
+    "need": { "en": "A design direction for a company website built by an agent", "pt": "Uma direção de design para um site de empresa feito por um agente" },
+    "why_not": { "en": "App screens or dashboards.", "pt": "Telas de app ou painéis." }
+  },
+  {
+    "repo": "emilkowalski/skills",
+    "pick": "Emil Kowalski skills",
+    "need": { "en": "An agent that picks animation curves and durations, or audits motion", "pt": "Um agente que escolhe curvas e durações de animação, ou audita movimento" },
+    "why_not": { "en": "You need runtime code: these are instructions, not a library.", "pt": "Precisa de código de execução: são instruções, não uma biblioteca." }
+  }
+]

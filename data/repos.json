@@ -1,0 +1,944 @@
+[
+  {
+    "repo": "motiondivision/motion",
+    "name": "Motion",
+    "category": "motion-web",
+    "licence": "MIT",
+    "use": {
+      "en": "Transitions, gestures, animated layout and exit animations in React (imported from motion/react).",
+      "pt": "Transições, gestos, layout animado e animação de saída em React (importado de motion/react)."
+    },
+    "avoid": {
+      "en": "When the effect can be done in plain CSS.",
+      "pt": "Quando o efeito sai em CSS puro."
+    },
+    "note": {
+      "en": "The package is called motion; framer-motion is the old name.",
+      "pt": "O pacote se chama motion; framer-motion é o nome antigo."
+    }
+  },
+  {
+    "repo": "juliangarnier/anime",
+    "name": "Anime.js",
+    "category": "motion-web",
+    "licence": "MIT",
+    "use": {
+      "en": "Timelines, stagger, SVG, text and scroll animation, also outside React.",
+      "pt": "Linha do tempo, stagger, SVG, texto e scroll, também fora de React."
+    },
+    "avoid": {
+      "en": "When the project already uses Motion: do not add a second animation library.",
+      "pt": "Quando o projeto já usa Motion: não some uma segunda biblioteca de animação."
+    },
+    "note": {
+      "en": "The current major release replaced the anime({...}) call with named functions (animate, createTimeline, stagger). Examples from the previous major release do not run.",
+      "pt": "A versão principal atual trocou a chamada anime({...}) por funções nomeadas (animate, createTimeline, stagger). Exemplos da versão principal anterior não rodam."
+    }
+  },
+  {
+    "repo": "franciscop/ola",
+    "name": "Ola",
+    "category": "motion-web",
+    "licence": "MIT",
+    "use": {
+      "en": "One value that follows another smoothly: a cursor, a counter, a camera.",
+      "pt": "Um valor que segue outro suavemente: cursor, contador, câmera."
+    },
+    "avoid": {
+      "en": "When you need named easing or sequences.",
+      "pt": "Quando precisa de easing nomeado ou de sequência."
+    },
+    "note": {
+      "en": "You read the value on every frame; it does not write to the DOM by itself.",
+      "pt": "O valor é lido a cada quadro; a biblioteca não escreve no DOM sozinha."
+    }
+  },
+  {
+    "repo": "jeremyckahn/shifty",
+    "name": "Shifty",
+    "category": "motion-web",
+    "licence": "MIT",
+    "use": {
+      "en": "Tweens with playback control (pause, rewind, seek) on plain data objects, without the DOM.",
+      "pt": "Tweens com controle de reprodução (pausar, voltar, buscar) em objetos de dados, sem DOM."
+    },
+    "avoid": {
+      "en": "When you only animate page elements.",
+      "pt": "Quando só anima elementos de página."
+    },
+    "note": {
+      "en": "It animates data objects; applying the values to the DOM is up to you.",
+      "pt": "Anima objetos de dados; aplicar os valores no DOM fica por sua conta."
+    }
+  },
+  {
+    "repo": "CreateJS/TweenJS",
+    "name": "TweenJS",
+    "category": "motion-web",
+    "licence": "MIT",
+    "use": {
+      "en": "Maintaining existing CreateJS code.",
+      "pt": "Manter código CreateJS existente."
+    },
+    "avoid": {
+      "en": "In any new project.",
+      "pt": "Em qualquer projeto novo."
+    },
+    "note": {
+      "en": "The latest commit read was from March 2021.",
+      "pt": "O último commit lido era de março de 2021."
+    }
+  },
+  {
+    "repo": "airbnb/lottie-web",
+    "name": "Lottie Web",
+    "category": "motion-web",
+    "licence": "MIT",
+    "use": {
+      "en": "Playing animations exported from After Effects as JSON.",
+      "pt": "Tocar animações exportadas do After Effects em JSON."
+    },
+    "avoid": {
+      "en": "When CSS or SVG can do the same: the player adds weight.",
+      "pt": "Quando CSS ou SVG fazem o mesmo: o player pesa."
+    },
+    "note": {
+      "en": "Use the lottie_light build (SVG only) when you need neither canvas nor expressions.",
+      "pt": "Use o build lottie_light (só SVG) quando não precisar de canvas nem de expressões."
+    }
+  },
+  {
+    "repo": "pmndrs/react-spring",
+    "name": "React Spring",
+    "category": "motion-web",
+    "licence": "MIT",
+    "use": {
+      "en": "Spring-physics animation in React.",
+      "pt": "Animação por física de mola em React."
+    },
+    "avoid": {
+      "en": "When the project already has Motion, which also does springs.",
+      "pt": "Quando o projeto já tem Motion, que também faz mola."
+    },
+    "note": {
+      "en": "At the time of reading, the newest line was still a beta release. Confirm the stable release before adopting.",
+      "pt": "No momento da leitura, a linha mais nova ainda era beta. Confira a versão estável antes de adotar."
+    }
+  },
+  {
+    "repo": "remotion-dev/skills",
+    "name": "Remotion (agent skills)",
+    "category": "video-by-code",
+    "licence": "no licence file found",
+    "use": {
+      "en": "MP4 video made from React: reels, ads, captions, data-driven clips. This repository holds the agent skills that teach an agent to work in a Remotion project.",
+      "pt": "Vídeo MP4 a partir de React: reels, anúncios, legendas, clipes dirigidos por dados. Este repositório reúne as skills que ensinam um agente a trabalhar num projeto Remotion."
+    },
+    "avoid": {
+      "en": "Before you have read Remotion's own licence terms: this repository has no licence file, and its license skill points to Remotion's licence and pricing pages.",
+      "pt": "Antes de ler os termos de licença do próprio Remotion: este repositório não tem arquivo de licença, e a skill de licença aponta para as páginas de licença e preços do Remotion."
+    },
+    "note": {
+      "en": "Animate with useCurrentFrame(), never with CSS animations: the render must give the same frame for the same instant.",
+      "pt": "Anime com useCurrentFrame(), nunca com animação CSS: o render precisa dar o mesmo quadro para o mesmo instante."
+    },
+    "licence_note": {
+      "en": "remotion-dev/skills: no licence file in the repository. Remotion has its own licence and sells licences; its license skill links to the terms, FAQ and pricing. Read them before commercial use.",
+      "pt": "remotion-dev/skills: o repositório não tem arquivo de licença. O Remotion tem licença própria e vende licenças; a skill de licença aponta para os termos, o FAQ e os preços. Leia antes de uso comercial."
+    }
+  },
+  {
+    "repo": "motion-canvas/motion-canvas",
+    "name": "Motion Canvas",
+    "category": "video-by-code",
+    "licence": "MIT",
+    "use": {
+      "en": "Explainer videos in TypeScript, with narration kept in sync.",
+      "pt": "Vídeos explicativos em TypeScript, com narração sincronizada."
+    },
+    "avoid": {
+      "en": "When you need React components or cloud rendering.",
+      "pt": "Quando precisa de componentes React ou de render em nuvem."
+    },
+    "note": {
+      "en": "Scenes are generator functions (yield*). The render comes out of the editor or the ffmpeg plugin.",
+      "pt": "As cenas são geradores (yield*). O render sai pelo editor ou pelo plugin de ffmpeg."
+    }
+  },
+  {
+    "repo": "ManimCommunity/manim",
+    "name": "Manim",
+    "category": "video-by-code",
+    "licence": "MIT",
+    "use": {
+      "en": "Mathematical and teaching animation: formulas, graphs, geometry (Python).",
+      "pt": "Animação matemática e didática: fórmulas, gráficos, geometria (Python)."
+    },
+    "avoid": {
+      "en": "When the environment only runs Node.",
+      "pt": "Quando o ambiente só roda Node."
+    },
+    "note": {
+      "en": "Not the same project as 3Blue1Brown's manimgl: the APIs differ. Formulas need LaTeX installed.",
+      "pt": "Não é o manimgl do 3Blue1Brown: as APIs são diferentes. Fórmulas pedem LaTeX instalado."
+    }
+  },
+  {
+    "repo": "mattdesl/gifenc",
+    "name": "gifenc",
+    "category": "video-by-code",
+    "licence": "MIT",
+    "use": {
+      "en": "Exporting GIF in the browser or in Node.",
+      "pt": "Exportar GIF no navegador ou em Node."
+    },
+    "avoid": {
+      "en": "When the destination accepts video: MP4 is smaller and better.",
+      "pt": "Quando o destino aceita vídeo: MP4 é menor e melhor."
+    },
+    "note": {
+      "en": "It only encodes: you hand over the RGBA pixels and choose the 256-colour palette, per frame or global.",
+      "pt": "Só codifica: você entrega os pixels RGBA e escolhe a paleta de 256 cores, por quadro ou global."
+    }
+  },
+  {
+    "repo": "heygen-com/hyperframes",
+    "name": "HyperFrames",
+    "category": "video-by-code",
+    "licence": "Apache 2.0",
+    "use": {
+      "en": "Turning HTML, CSS, JavaScript and seekable animations into deterministic MP4 video, from a CLI or from a coding agent with skills.",
+      "pt": "Transformar HTML, CSS, JavaScript e animações com seek em vídeo MP4 determinístico, pela linha de comando ou por um agente de código com skills."
+    },
+    "avoid": {
+      "en": "When you want React components as the video source: that is Remotion's model.",
+      "pt": "Quando quer componentes React como fonte do vídeo: esse é o modelo do Remotion."
+    },
+    "note": {
+      "en": "The framework is Apache 2.0. The hosted Studio app and the hosted MCP connector are separate products, and the app has a paid plan.",
+      "pt": "O framework é Apache 2.0. O app Studio e o conector MCP hospedado são produtos à parte, e o app tem plano pago."
+    },
+    "licence_note": {
+      "en": "heygen-com/hyperframes: the code is Apache 2.0, but its CREDITS file says some catalog pieces vendor GSAP under the GSAP Standard License (not an OSI open-source licence), and the studio uses mediabunny under MPL-2.0. Check the pieces you copy.",
+      "pt": "heygen-com/hyperframes: o código é Apache 2.0, mas o arquivo CREDITS diz que algumas peças do catálogo trazem o GSAP sob a GSAP Standard License (que não é licença open source da OSI) e que o studio usa mediabunny sob MPL-2.0. Confira as peças que copiar."
+    }
+  },
+  {
+    "repo": "bangtutorial/bang-motion",
+    "name": "Bang Motion",
+    "category": "video-by-code",
+    "licence": "MIT",
+    "use": {
+      "en": "An agent skill that builds openers, promo clips, product demos, kinetic typography and explainers as a single index.html that plays like a video, with optional frame-by-frame MP4 export.",
+      "pt": "Uma skill de agente que monta aberturas, vídeos promocionais, demos de produto, tipografia cinética e explainers num único index.html que toca como vídeo, com exportação opcional para MP4 quadro a quadro."
+    },
+    "avoid": {
+      "en": "When you need a component library or a render pipeline that does not depend on a browser and a CDN.",
+      "pt": "Quando precisa de uma biblioteca de componentes ou de um pipeline de render que não dependa de navegador e de CDN."
+    },
+    "note": {
+      "en": "Its README says GSAP and fonts load from a CDN to watch the result.",
+      "pt": "O README diz que o GSAP e as fontes carregam de uma CDN para assistir ao resultado."
+    },
+    "licence_note": {
+      "en": "bangtutorial/bang-motion: the skill is MIT, but the pieces it generates load GSAP from a CDN. GSAP has its own licence (HyperFrames' credits call it the GSAP Standard License, not an OSI open-source licence). Read it before commercial use.",
+      "pt": "bangtutorial/bang-motion: a skill é MIT, mas as peças geradas carregam o GSAP de uma CDN. O GSAP tem licença própria (os créditos do HyperFrames a chamam de GSAP Standard License, que não é licença open source da OSI). Leia antes de uso comercial."
+    }
+  },
+  {
+    "repo": "lemomo-ai/lemo-opuscar",
+    "name": "Lemo-Opuscar",
+    "category": "video-by-code",
+    "licence": "MIT (code), CC BY-NC 4.0 (docs), CC BY 4.0 (films)",
+    "use": {
+      "en": "A library of film styles that a coding agent follows to make a short film entirely in code, from a style folder with its demo film and instructions.",
+      "pt": "Uma biblioteca de estilos de filme que um agente de código segue para fazer um filme curto inteiramente em código, a partir de uma pasta de estilo com filme de demonstração e instruções."
+    },
+    "avoid": {
+      "en": "When you want to copy its Markdown guides into a commercial product or service: the docs are non-commercial by default.",
+      "pt": "Quando quer copiar os guias em Markdown para um produto ou serviço comercial: os docs são não comerciais por padrão."
+    },
+    "note": {
+      "en": "Needs Node, ffmpeg and Python (see its README for the minimum versions). Its README says it is built for Claude and that other models may not reproduce the styles well.",
+      "pt": "Pede Node, ffmpeg e Python (veja no README as versões mínimas). O README diz que foi feito para o Claude e que outros modelos podem não reproduzir bem os estilos."
+    },
+    "licence_note": {
+      "en": "lemomo-ai/lemo-opuscar: code is MIT, every Markdown file and the image prompts are CC BY-NC 4.0, demo films and stills are CC BY 4.0, and third-party material (fonts, music, samples, footage) keeps its own terms. Putting the docs into a product or service run for commercial advantage needs a commercial licence; films you make with it are yours. Read LICENSE in the repository.",
+      "pt": "lemomo-ai/lemo-opuscar: o código é MIT, todo arquivo Markdown e os prompts de imagem são CC BY-NC 4.0, os filmes e imagens de demonstração são CC BY 4.0, e material de terceiros (fontes, músicas, samples, imagens) mantém os próprios termos. Colocar os docs num produto ou serviço com fim comercial exige licença comercial; os filmes que você fizer com a biblioteca são seus. Leia o LICENSE do repositório."
+    }
+  },
+  {
+    "repo": "jonobr1/two.js",
+    "name": "Two.js",
+    "category": "2d-canvas",
+    "licence": "MIT",
+    "use": {
+      "en": "2D vector drawing in code, with the same API on SVG, canvas or WebGL.",
+      "pt": "Vetor 2D desenhado por código, com a mesma API em SVG, canvas ou WebGL."
+    },
+    "avoid": {
+      "en": "When you need dragging, events and layers: use Konva.",
+      "pt": "Quando precisa de arrastar, eventos e camadas: use Konva."
+    },
+    "note": {
+      "en": "It has no pointer events per shape.",
+      "pt": "Não traz eventos de ponteiro por forma."
+    }
+  },
+  {
+    "repo": "konvajs/konva",
+    "name": "Konva",
+    "category": "2d-canvas",
+    "licence": "MIT",
+    "use": {
+      "en": "Interactive 2D canvas: dragging, selection, layers, editors.",
+      "pt": "Canvas 2D interativo: arrastar, selecionar, camadas, editor."
+    },
+    "avoid": {
+      "en": "When the scene is only decorative.",
+      "pt": "Quando a cena é só decorativa."
+    },
+    "note": {
+      "en": "Every Layer is its own canvas: keep layers few and use batchDraw instead of redrawing everything.",
+      "pt": "Cada Layer é um canvas: poucas camadas, e batchDraw em vez de redesenhar tudo."
+    }
+  },
+  {
+    "repo": "drawcall/Proton",
+    "name": "Proton",
+    "category": "2d-canvas",
+    "licence": "MIT",
+    "use": {
+      "en": "2D particles with emitters, behaviours and zones.",
+      "pt": "Partículas 2D com emissores, comportamentos e zonas."
+    },
+    "avoid": {
+      "en": "When you need only a few dozen points: do them by hand.",
+      "pt": "Quando precisa de poucas dezenas de pontos: faça à mão."
+    },
+    "note": {
+      "en": "It is 2D. For 3D particles use instanced points in Three.js.",
+      "pt": "É 2D. Para partículas em 3D, use pontos instanciados no Three.js."
+    }
+  },
+  {
+    "repo": "mrdoob/three.js",
+    "name": "Three.js",
+    "category": "3d",
+    "licence": "MIT",
+    "use": {
+      "en": "3D scenes on the web, interactive backgrounds, extruded logos.",
+      "pt": "Cena 3D na web, fundo interativo, logotipo extrudado."
+    },
+    "avoid": {
+      "en": "For a 2D effect that CSS or canvas can do.",
+      "pt": "Para um efeito 2D que CSS ou canvas resolvem."
+    },
+    "note": {
+      "en": "The API changes between releases: pin an exact version and read the migration guide when upgrading. Load it with a dynamic import() in the browser only, and keep a static fallback for no JavaScript, reduced motion and slow devices.",
+      "pt": "A API muda a cada revisão: fixe a versão exata e leia o guia de migração ao subir. Carregue por import() dinâmico só no navegador e mantenha uma alternativa estática para JavaScript desligado, movimento reduzido e máquina lenta."
+    }
+  },
+  {
+    "repo": "BabylonJS/Babylon.js",
+    "name": "Babylon.js",
+    "category": "3d",
+    "licence": "Apache 2.0",
+    "use": {
+      "en": "A full 3D engine: physics, GUI, inspector, XR.",
+      "pt": "Motor 3D completo: física, GUI, inspetor, XR."
+    },
+    "avoid": {
+      "en": "On a content page: it is heavy for a background.",
+      "pt": "Em página de conteúdo: é pesado para um fundo."
+    },
+    "note": {
+      "en": "Import by path (@babylonjs/core/...) so the bundler can drop what you do not use.",
+      "pt": "Importe por caminho (@babylonjs/core/...) para o empacotador cortar o que não usa."
+    }
+  },
+  {
+    "repo": "lume/lume",
+    "name": "LUME",
+    "category": "3d",
+    "licence": "MIT",
+    "use": {
+      "en": "Declarative 3D with HTML elements.",
+      "pt": "3D declarativo em elementos HTML."
+    },
+    "avoid": {
+      "en": "In production: it was an alpha release when read.",
+      "pt": "Em produção: estava em versão alfa quando foi lido."
+    },
+    "note": {
+      "en": "Alpha, and no commit since October 2025 at the time of reading.",
+      "pt": "Alfa, e sem commit desde outubro de 2025 no momento da leitura."
+    }
+  },
+  {
+    "repo": "godotengine/godot",
+    "name": "Godot",
+    "category": "3d",
+    "licence": "MIT",
+    "use": {
+      "en": "Games and interactive scenes exported to web or desktop.",
+      "pt": "Jogo e cena interativa exportados para web ou desktop."
+    },
+    "avoid": {
+      "en": "For a website or a video: it is an engine, not a library.",
+      "pt": "Para site ou vídeo: é um motor, não uma biblioteca."
+    },
+    "note": {
+      "en": "Web export needs WebAssembly and, with threads, cross-origin isolation headers.",
+      "pt": "Export para web pede WebAssembly e, com threads, cabeçalhos de isolamento de origem."
+    }
+  },
+  {
+    "repo": "blender/blender",
+    "name": "Blender",
+    "category": "3d",
+    "licence": "GPL",
+    "use": {
+      "en": "Skeletal characters and 3D for rendering or glTF export, scripted with Python (bpy) in headless mode.",
+      "pt": "Personagem com esqueleto e 3D para render ou exportação glTF, automatizado com Python (bpy) em modo sem interface."
+    },
+    "avoid": {
+      "en": "For a simple shape you can build in code. Never as a dependency of a web page: use it to produce an asset.",
+      "pt": "Para forma simples que se constrói em código. Nunca como dependência de página web: use para produzir um ativo."
+    },
+    "note": {
+      "en": "Automate with blender -b -P script.py and export glTF for the web.",
+      "pt": "Automatize com blender -b -P script.py e exporte glTF para a web."
+    },
+    "licence_note": {
+      "en": "blender/blender: GPL. It matters for code that embeds Blender, not for the file Blender generates.",
+      "pt": "blender/blender: GPL. Importa para código que embute o Blender, não para o arquivo que ele gera."
+    }
+  },
+  {
+    "repo": "shadcn-ui/ui",
+    "name": "shadcn/ui",
+    "category": "interface-components",
+    "licence": "MIT",
+    "use": {
+      "en": "Components you copy into your own project and then own, to build your own component library.",
+      "pt": "Componentes que você copia para o seu projeto e passa a ser dono, para montar a sua própria biblioteca."
+    },
+    "avoid": {
+      "en": "When you want a versioned dependency that you update with a package manager: the code lives in your repository after you add it.",
+      "pt": "Quando quer uma dependência versionada que se atualiza pelo gerenciador de pacotes: depois de adicionar, o código fica no seu repositório."
+    },
+    "note": {
+      "en": "A skill in the repository migrates components between Radix UI and Base UI, so do not mix the two bases in one project.",
+      "pt": "Uma skill do repositório migra componentes entre Radix UI e Base UI, então não misture as duas bases no mesmo projeto."
+    }
+  },
+  {
+    "repo": "mantinedev/mantine",
+    "name": "Mantine",
+    "category": "interface-components",
+    "licence": "MIT",
+    "use": {
+      "en": "Ready-made styled components for internal panels and prototypes, where the default look is not a problem.",
+      "pt": "Componentes prontos e com visual, para painel interno e protótipo, onde a cara padrão não é problema."
+    },
+    "avoid": {
+      "en": "On a public site with its own identity.",
+      "pt": "Em site público com identidade própria."
+    },
+    "note": {
+      "en": "It ships its own CSS and a theme provider; it does not combine with Tailwind without care.",
+      "pt": "Traz CSS próprio e tema por provedor; não combina com Tailwind sem cuidado."
+    }
+  },
+  {
+    "repo": "chakra-ui/chakra-ui",
+    "name": "Chakra UI",
+    "category": "interface-components",
+    "licence": "MIT",
+    "use": {
+      "en": "Accessible components with their own style system.",
+      "pt": "Componentes acessíveis com sistema de estilo próprio."
+    },
+    "avoid": {
+      "en": "In a Tailwind project: that makes two style systems.",
+      "pt": "Em projeto com Tailwind: seriam dois sistemas de estilo."
+    },
+    "note": {
+      "en": "The current major release changed the API from the previous one: older examples do not run.",
+      "pt": "A versão principal atual mudou a API em relação à anterior: exemplo antigo não roda."
+    }
+  },
+  {
+    "repo": "adobe/react-spectrum",
+    "name": "React Aria",
+    "category": "interface-components",
+    "licence": "Apache 2.0",
+    "use": {
+      "en": "Complete accessible behaviour (keyboard, screen reader, touch) for components you design yourself, through react-aria-components.",
+      "pt": "Comportamento acessível completo (teclado, leitor de tela, toque) em componente que você mesmo desenha, via react-aria-components."
+    },
+    "avoid": {
+      "en": "When the project's existing Radix-based components already cover the component.",
+      "pt": "Quando os componentes do projeto, baseados em Radix, já cobrem o componente."
+    },
+    "note": {
+      "en": "The repository holds three things: React Aria (behaviour), React Stately (state) and React Spectrum (Adobe's visual layer). For your own interface you need only the first two.",
+      "pt": "O repositório tem três coisas: React Aria (comportamento), React Stately (estado) e React Spectrum (o visual da Adobe). Para interface própria, só as duas primeiras."
+    }
+  },
+  {
+    "repo": "mui/base-ui",
+    "name": "Base UI",
+    "category": "interface-components",
+    "licence": "MIT",
+    "use": {
+      "en": "Unstyled parts to assemble your own design system.",
+      "pt": "Peças sem estilo para montar o próprio sistema."
+    },
+    "avoid": {
+      "en": "In a project that already uses Radix: do not mix the two.",
+      "pt": "Em projeto que já usa Radix: não misturar os dois."
+    },
+    "note": {
+      "en": "The package is @base-ui/react. It is not Material UI.",
+      "pt": "O pacote é @base-ui/react. Não é o Material UI."
+    }
+  },
+  {
+    "repo": "saadeghi/daisyui",
+    "name": "daisyUI",
+    "category": "interface-components",
+    "licence": "MIT",
+    "use": {
+      "en": "Themes switched by class on top of Tailwind, without JavaScript.",
+      "pt": "Temas trocáveis por classe sobre Tailwind, sem JavaScript."
+    },
+    "avoid": {
+      "en": "When the project already has its own components.",
+      "pt": "Quando o projeto já tem componentes próprios."
+    },
+    "note": {
+      "en": "The current major release targets Tailwind 4 and is added with @plugin in the CSS.",
+      "pt": "A versão principal atual é para Tailwind 4 e entra por @plugin no CSS."
+    }
+  },
+  {
+    "repo": "react-hook-form/react-hook-form",
+    "name": "React Hook Form",
+    "category": "forms-tables-data",
+    "licence": "MIT",
+    "use": {
+      "en": "Forms with per-field validation and little re-rendering.",
+      "pt": "Formulário com validação por campo e pouco re-render."
+    },
+    "avoid": {
+      "en": "For a two-field form: native state and native validation are enough.",
+      "pt": "Em formulário de dois campos: estado e validação nativa bastam."
+    },
+    "note": {
+      "en": "A controlled field from a UI library needs Controller.",
+      "pt": "Campo controlado de biblioteca de interface precisa de Controller."
+    }
+  },
+  {
+    "repo": "TanStack/table",
+    "name": "TanStack Table",
+    "category": "forms-tables-data",
+    "licence": "MIT",
+    "use": {
+      "en": "Table logic: sort, filter, group and paginate.",
+      "pt": "Tabela com ordenar, filtrar, agrupar e paginar."
+    },
+    "avoid": {
+      "en": "For a small, fixed table: a plain <table> is enough.",
+      "pt": "Em tabela pequena e fixa: um <table> basta."
+    },
+    "note": {
+      "en": "It is logic only: the table markup is yours. The current major release changed the API from the previous one.",
+      "pt": "É só a lógica: a marcação da tabela é sua. A versão principal atual mudou a API da anterior."
+    }
+  },
+  {
+    "repo": "TanStack/virtual",
+    "name": "TanStack Virtual",
+    "category": "forms-tables-data",
+    "licence": "MIT",
+    "use": {
+      "en": "Lists or grids with thousands of rows.",
+      "pt": "Lista ou grade com milhares de linhas."
+    },
+    "avoid": {
+      "en": "With fewer than a few hundred items: do not virtualise.",
+      "pt": "Com menos de umas centenas de itens: não virtualize."
+    },
+    "note": {
+      "en": "The container needs a fixed height and its own scroll; items of variable height need measuring.",
+      "pt": "O contêiner precisa de altura fixa e rolagem própria; item de altura variável pede medição."
+    }
+  },
+  {
+    "repo": "transloadit/uppy",
+    "name": "Uppy",
+    "category": "forms-tables-data",
+    "licence": "MIT",
+    "use": {
+      "en": "Large, resumable file uploads from several sources.",
+      "pt": "Envio de arquivo grande, retomável, com várias origens."
+    },
+    "avoid": {
+      "en": "For one small file: use <input type=\"file\">.",
+      "pt": "Para um arquivo pequeno: use <input type=\"file\">."
+    },
+    "note": {
+      "en": "Resumable upload depends on the server (tus or S3 multipart); without it, it is an ordinary upload.",
+      "pt": "O envio retomável depende do servidor (tus ou S3 em partes); sem isso é envio comum."
+    }
+  },
+  {
+    "repo": "emilkowalski/vaul",
+    "name": "Vaul",
+    "category": "interaction-pieces",
+    "licence": "MIT",
+    "use": {
+      "en": "A drawer you drag up from the bottom, on phones.",
+      "pt": "Gaveta que se arrasta de baixo, no celular."
+    },
+    "avoid": {
+      "en": "In a new project that does not already use it: its README says the repository is no longer maintained.",
+      "pt": "Em projeto novo que ainda não a usa: o README diz que o repositório está sem manutenção."
+    },
+    "note": {
+      "en": "It works, but do not count on fixes.",
+      "pt": "Funciona, mas não conte com correção."
+    }
+  },
+  {
+    "repo": "nolimits4web/swiper",
+    "name": "Swiper",
+    "category": "interaction-pieces",
+    "licence": "MIT",
+    "use": {
+      "en": "A touch carousel with many features.",
+      "pt": "Carrossel por toque com muitos recursos."
+    },
+    "avoid": {
+      "en": "When the project already has a carousel, or when CSS scroll-snap is enough.",
+      "pt": "Quando o projeto já tem carrossel, ou quando scroll-snap em CSS resolve."
+    },
+    "note": {
+      "en": "Import only the modules you use, plus the CSS of each.",
+      "pt": "Importe só os módulos usados e o CSS de cada um."
+    }
+  },
+  {
+    "repo": "phosphor-icons/core",
+    "name": "Phosphor",
+    "category": "interaction-pieces",
+    "licence": "MIT",
+    "use": {
+      "en": "One consistent icon set in six weights.",
+      "pt": "Um conjunto único de ícones, em seis pesos."
+    },
+    "avoid": {
+      "en": "When the project already uses another icon set: do not mix two.",
+      "pt": "Quando o projeto já usa outro conjunto: não misture dois."
+    },
+    "note": {
+      "en": "This repository is the SVG files. In React the package is @phosphor-icons/react, imported one icon at a time.",
+      "pt": "Este repositório são os SVG. Em React o pacote é @phosphor-icons/react, importado por ícone."
+    }
+  },
+  {
+    "repo": "excalidraw/excalidraw",
+    "name": "Excalidraw",
+    "category": "editors-canvases",
+    "licence": "MIT",
+    "use": {
+      "en": "Sketching flows, wireframes and diagrams by hand.",
+      "pt": "Rascunhar fluxo, wireframe ou diagrama à mão."
+    },
+    "avoid": {
+      "en": "When the diagram goes on the final page: draw it in SVG.",
+      "pt": "Quando o diagrama vai para a página final: desenhe em SVG."
+    },
+    "note": {
+      "en": "The embeddable package is @excalidraw/excalidraw. The drawing is JSON: keep the file, not only the image.",
+      "pt": "O pacote para embutir é @excalidraw/excalidraw. O desenho é JSON: guarde o arquivo e não só a imagem."
+    }
+  },
+  {
+    "repo": "GrapesJS/grapesjs",
+    "name": "GrapesJS",
+    "category": "editors-canvases",
+    "licence": "BSD 3-Clause",
+    "use": {
+      "en": "A visual page editor inside your product, where users drag blocks.",
+      "pt": "Editor visual de página dentro do produto, onde o usuário arrasta blocos."
+    },
+    "avoid": {
+      "en": "When the page is yours and rarely changes: write the HTML.",
+      "pt": "Quando a página é sua e muda pouco: escreva o HTML."
+    },
+    "note": {
+      "en": "It produces HTML and CSS written by users: treat it as untrusted content before publishing.",
+      "pt": "Gera HTML e CSS do usuário: trate como conteúdo não confiável antes de publicar."
+    }
+  },
+  {
+    "repo": "ueberdosis/tiptap",
+    "name": "Tiptap",
+    "category": "editors-canvases",
+    "licence": "MIT",
+    "use": {
+      "en": "A rich text editor: bold, lists, mentions, collaboration.",
+      "pt": "Editor de texto rico: negrito, listas, menções, colaboração."
+    },
+    "avoid": {
+      "en": "For a plain text field or plain Markdown.",
+      "pt": "Em campo de texto simples ou Markdown puro."
+    },
+    "note": {
+      "en": "The core is open; hosted collaboration and some features are the company's paid service.",
+      "pt": "O núcleo é aberto; colaboração hospedada e alguns recursos são serviço pago da empresa."
+    },
+    "licence_note": {
+      "en": "ueberdosis/tiptap: the repository is MIT, but hosted collaboration and some features are a paid service of the company that makes it.",
+      "pt": "ueberdosis/tiptap: o repositório é MIT, mas a colaboração hospedada e alguns recursos são serviço pago da empresa que o mantém."
+    }
+  },
+  {
+    "repo": "xyflow/xyflow",
+    "name": "React Flow",
+    "category": "editors-canvases",
+    "licence": "MIT",
+    "use": {
+      "en": "Graphs of draggable nodes: flows, automations, mind maps (@xyflow/react).",
+      "pt": "Grafo de nós arrastáveis: fluxos, automações, mapas mentais (@xyflow/react)."
+    },
+    "avoid": {
+      "en": "For a diagram that does not move: use SVG.",
+      "pt": "Para diagrama parado: SVG."
+    },
+    "note": {
+      "en": "The old reactflow package was renamed. The container needs a defined width and height.",
+      "pt": "O pacote antigo reactflow foi renomeado. O contêiner precisa de largura e altura definidas."
+    }
+  },
+  {
+    "repo": "style-dictionary/style-dictionary",
+    "name": "Style Dictionary",
+    "category": "tokens-styling",
+    "licence": "Apache 2.0",
+    "use": {
+      "en": "One source of truth for colours, type and spacing across web, app and video.",
+      "pt": "Uma fonte única de cores, tipos e espaços para web, app e vídeo."
+    },
+    "avoid": {
+      "en": "For a single project whose variables live in the CSS.",
+      "pt": "Em um projeto só, com as variáveis no CSS."
+    },
+    "note": {
+      "en": "The tokens are the source: never edit the generated file.",
+      "pt": "Os tokens são a fonte: nunca edite o arquivo gerado."
+    }
+  },
+  {
+    "repo": "unocss/unocss",
+    "name": "UnoCSS",
+    "category": "tokens-styling",
+    "licence": "MIT",
+    "use": {
+      "en": "On-demand utility classes outside Tailwind.",
+      "pt": "Classes utilitárias sob demanda fora do Tailwind."
+    },
+    "avoid": {
+      "en": "When the project already uses Tailwind.",
+      "pt": "Quando o projeto já usa Tailwind."
+    },
+    "note": {
+      "en": "Running it alongside Tailwind in the same project causes class conflicts.",
+      "pt": "Não roda junto com Tailwind no mesmo projeto sem conflito de classes."
+    }
+  },
+  {
+    "repo": "testing-library/react-testing-library",
+    "name": "Testing Library",
+    "category": "quality",
+    "licence": "MIT",
+    "use": {
+      "en": "Testing a screen by what the user sees and clicks.",
+      "pt": "Testar a tela pelo que o usuário vê e clica."
+    },
+    "avoid": {
+      "en": "For end-to-end flows in a real browser: use Playwright.",
+      "pt": "Para fluxo de ponta a ponta no navegador: use Playwright."
+    },
+    "note": {
+      "en": "Query by role and text (getByRole), not by class or data-testid.",
+      "pt": "Busque por papel e texto (getByRole), não por classe nem data-testid."
+    }
+  },
+  {
+    "repo": "GoogleChrome/lighthouse",
+    "name": "Lighthouse",
+    "category": "quality",
+    "licence": "Apache 2.0",
+    "use": {
+      "en": "Measuring speed, accessibility and best practices of a page.",
+      "pt": "Medir velocidade, acessibilidade e boas práticas de uma página."
+    },
+    "avoid": {
+      "en": "As your only proof: it measures one lab load.",
+      "pt": "Como única prova: ele mede uma carga em laboratório."
+    },
+    "note": {
+      "en": "Run it in an incognito window and more than once: the score varies between runs.",
+      "pt": "Rode em aba anônima e mais de uma vez: a nota varia entre execuções."
+    }
+  },
+  {
+    "repo": "emilkowalski/skills",
+    "name": "Emil Kowalski skills",
+    "category": "agent-skills",
+    "licence": "MIT",
+    "use": {
+      "en": "Agent skills that choose the curve, duration and properties of an animation, review or audit motion, and fix common interface mistakes (layout shift, worst-case data, mobile feel).",
+      "pt": "Skills de agente que escolhem curva, duração e propriedades de uma animação, revisam ou auditam movimento e corrigem erros comuns de interface (layout shift, dados de pior caso, sensação de app no celular)."
+    },
+    "avoid": {
+      "en": "As a code dependency: these are written instructions for an agent, not a runtime library.",
+      "pt": "Como dependência de código: são instruções escritas para um agente, não uma biblioteca de execução."
+    },
+    "note": {
+      "en": "They encode the author's own opinions about interface polish. Treat them as one point of view.",
+      "pt": "Codificam as opiniões do próprio autor sobre acabamento de interface. Trate como um ponto de vista."
+    }
+  },
+  {
+    "repo": "fatihaydost/brand-identity-skill",
+    "name": "brand-identity",
+    "category": "agent-skills",
+    "licence": "MIT",
+    "use": {
+      "en": "An agent skill that designs a logo, typography and colour palette as one system, measures them (contrast, colour-blindness simulation, glyph coverage, font licences, small-size logo renders) and exports a brand guidelines kit.",
+      "pt": "Uma skill de agente que desenha logo, tipografia e paleta de cores como um sistema só, mede o resultado (contraste, simulação de daltonismo, cobertura de glifos, licenças de fontes, logo em tamanho pequeno) e exporta um kit de guia de marca."
+    },
+    "avoid": {
+      "en": "When the brand already exists, or when your agent cannot run Python and a local browser.",
+      "pt": "Quando a marca já existe, ou quando o seu agente não roda Python nem um navegador local."
+    },
+    "note": {
+      "en": "It downloads fonts from Google Fonts and packages from PyPI, so it needs an open network. Its TRADEMARKS file says the colour library holds approximations of colours measured on public sites, not brand specifications.",
+      "pt": "Baixa fontes do Google Fonts e pacotes do PyPI, então precisa de rede aberta. O arquivo TRADEMARKS diz que a biblioteca de cores guarda aproximações medidas em sites públicos, não especificações de marca."
+    }
+  },
+  {
+    "repo": "enesozturk/dimensional-drawing",
+    "name": "dimensional-drawing",
+    "category": "agent-skills",
+    "licence": "MIT",
+    "use": {
+      "en": "Skills that turn a UI component into a one-sheet monochrome technical drawing (paddings, gaps, radii, layers), and that sheet into a short motion film.",
+      "pt": "Skills que transformam um componente de interface numa folha técnica monocromática (paddings, espaços, raios, camadas) e essa folha num filme curto."
+    },
+    "avoid": {
+      "en": "When you need colour, copy or content in the spec: the drawing is gray only and describes architecture, not content.",
+      "pt": "Quando precisa de cor, texto ou conteúdo na especificação: o desenho é só em cinza e descreve arquitetura, não conteúdo."
+    },
+    "note": {
+      "en": "The motion skill is optimised for Claude Motion. The headless renderer needs Node and ffmpeg, and its README says other animation libraries were not tested.",
+      "pt": "A skill de movimento é otimizada para o Claude Motion. O renderizador sem interface pede Node e ffmpeg, e o README diz que outras bibliotecas de animação não foram testadas."
+    }
+  },
+  {
+    "repo": "benjitaylor/skills",
+    "name": "Stageshow",
+    "category": "agent-skills",
+    "licence": "MIT",
+    "use": {
+      "en": "The stageshow skill: faux product UI built in React as stills, feature cards, bento grids and animated cursor demos, with tools that film the result so the agent can check it.",
+      "pt": "A skill stageshow: interface de produto falsa feita em React, como imagens, cards de recurso, bento grids e demos com cursor animado, com ferramentas que filmam o resultado para o agente conferir."
+    },
+    "avoid": {
+      "en": "When the page must show real screenshots, or when you cannot show imitation of real products.",
+      "pt": "Quando a página precisa mostrar capturas reais, ou quando não pode exibir imitação de produtos reais."
+    },
+    "note": {
+      "en": "The licence file is inside the stageshow folder, not at the repository root.",
+      "pt": "O arquivo de licença fica dentro da pasta stageshow, não na raiz do repositório."
+    },
+    "licence_note": {
+      "en": "benjitaylor/skills (stageshow): the source is MIT, but its NOTICE says the app icons in assets/app-icons.ts are third-party artwork not covered by the MIT licence, and that product names and marks stay with their owners. Brand SVGs in kit/brands/ keep the licences listed in its SOURCES.md.",
+      "pt": "benjitaylor/skills (stageshow): o código é MIT, mas o NOTICE diz que os ícones de app em assets/app-icons.ts são arte de terceiros fora da licença MIT e que nomes e marcas de produto continuam com os donos. Os SVG de marcas em kit/brands/ mantêm as licenças listadas no SOURCES.md."
+    }
+  },
+  {
+    "repo": "Leonxlnx/taste-skill",
+    "name": "Taste Skill",
+    "category": "agent-skills",
+    "licence": "MIT",
+    "use": {
+      "en": "An agent skill for building company websites: it deals a palette, type pairing and hero layout for the kind of page, then runs a checker before handing the page over.",
+      "pt": "Uma skill de agente para montar sites de empresa: sorteia paleta, par de fontes e layout de hero conforme o tipo de página e roda um verificador antes de entregar."
+    },
+    "avoid": {
+      "en": "For app screens or dashboards: its README describes it as a skill for company websites.",
+      "pt": "Para telas de app ou painéis: o README a descreve como skill para sites de empresa."
+    },
+    "note": {
+      "en": "Its scripts need Node and an installed Chrome, Edge or Chromium; ffmpeg is optional.",
+      "pt": "Os scripts pedem Node e um Chrome, Edge ou Chromium instalado; ffmpeg é opcional."
+    }
+  },
+  {
+    "repo": "miqdadbadjuber/anti-slop",
+    "name": "antislop",
+    "category": "agent-skills",
+    "licence": "MIT",
+    "use": {
+      "en": "A rulebook an agent reads every session to stop generic UI, generic copy and AI-shaped code: rules in three tiers, plus skills for UI, copy, accessibility, mobile layout and code comments.",
+      "pt": "Um livro de regras que o agente lê a cada sessão para barrar interface genérica, texto genérico e código com cara de IA: regras em três níveis, mais skills de interface, texto, acessibilidade, layout mobile e comentários de código."
+    },
+    "avoid": {
+      "en": "As a style guide: it prescribes no colours, fonts or layouts. For UI work meant to ship, its README says a DESIGN.md with the direction is mandatory.",
+      "pt": "Como guia de estilo: não prescreve cores, fontes nem layouts. Para interface que vai ao ar, o README diz que um DESIGN.md com a direção é obrigatório."
+    }
+  },
+  {
+    "repo": "refinedev/refine",
+    "name": "Refine",
+    "category": "dashboards",
+    "licence": "MIT",
+    "use": {
+      "en": "A headless React framework for CRUD-heavy apps: admin panels, dashboards and internal tools, with authentication, access control, routing and data providers.",
+      "pt": "Um framework React sem interface própria para apps de CRUD: painéis administrativos, dashboards e ferramentas internas, com autenticação, controle de acesso, rotas e provedores de dados."
+    },
+    "avoid": {
+      "en": "For a marketing site, or for one screen with a few charts: the framework is more than you need.",
+      "pt": "Para site institucional, ou para uma tela com alguns gráficos: o framework é mais do que você precisa."
+    },
+    "note": {
+      "en": "It works with any UI (Tailwind, Ant Design, Material UI, Mantine, Chakra UI). Its latest commit at the time of reading was older than that of most other entries here, so check activity before adopting.",
+      "pt": "Funciona com qualquer interface (Tailwind, Ant Design, Material UI, Mantine, Chakra UI). O último commit na hora da leitura era mais antigo que o da maioria das outras entradas, então confira a atividade antes de adotar."
+    }
+  },
+  {
+    "repo": "tremorlabs/tremor",
+    "name": "Tremor",
+    "category": "dashboards",
+    "licence": "Apache 2.0",
+    "use": {
+      "en": "Copy-and-paste React components for charts and dashboards, built on Tailwind CSS and Radix UI.",
+      "pt": "Componentes React de copiar e colar para gráficos e dashboards, feitos sobre Tailwind CSS e Radix UI."
+    },
+    "avoid": {
+      "en": "In a project without Tailwind, or when you need an actively updated library.",
+      "pt": "Em projeto sem Tailwind, ou quando precisa de uma biblioteca com atualização ativa."
+    },
+    "note": {
+      "en": "This repository is the copy-and-paste set (package name tremor-raw). Its latest commit at the time of reading was from October 2025, the oldest of the repositories read in this round.",
+      "pt": "Este repositório é o conjunto de copiar e colar (pacote tremor-raw). O último commit na hora da leitura era de outubro de 2025, o mais antigo entre os repositórios lidos nesta rodada."
+    }
+  }
+]
