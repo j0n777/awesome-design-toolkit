@@ -906,6 +906,24 @@
     }
   },
   {
+    "repo": "AceDataCloud/Skills",
+    "name": "Ace Data Cloud Skills (Seedream Image)",
+    "category": "agent-skills",
+    "licence": "Apache 2.0",
+    "use": {
+      "en": "Recover positioned layers and styled text from a flat poster for follow-up design edits.",
+      "pt": "Recupere camadas posicionadas e texto com estilo de um cartaz achatado para continuar a edição."
+    },
+    "avoid": {
+      "en": "When artwork must stay offline or you need exact preservation of the original editable source.",
+      "pt": "Quando a arte precisa ficar offline ou você precisa preservar exatamente o arquivo editável original."
+    },
+    "note": {
+      "en": "The Seedream Image skill is open source. Image processing requires an account and uses the hosted, metered Ace Data Cloud API.",
+      "pt": "A skill Seedream Image tem código aberto. O processamento de imagens exige uma conta e usa a API hospedada da Ace Data Cloud, cobrada por uso."
+    }
+  },
+  {
     "repo": "refinedev/refine",
     "name": "Refine",
     "category": "dashboards",
