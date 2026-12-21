@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge-flat.svg"></a>
-  <img alt="entradas: 51" src="https://img.shields.io/badge/entradas-51-0969da?style=flat">
+  <img alt="entradas: 52" src="https://img.shields.io/badge/entradas-52-0969da?style=flat">
   <img alt="categorias: 12" src="https://img.shields.io/badge/categorias-12-0969da?style=flat">
   <a href="LICENSE"><img alt="CC0 1.0" src="https://img.shields.io/badge/licen%C3%A7a-CC0--1.0-6e7781?style=flat"></a>
   <a href="CONTRIBUTING.md"><img alt="PRs bem-vindos" src="https://img.shields.io/badge/PRs-bem--vindos-2da44e?style=flat"></a>
@@ -105,7 +105,7 @@
 - [Editores e telas de desenho](#editores-e-telas-de-desenho) (4)
 - [Tokens e estilo](#tokens-e-estilo) (2)
 - [Teste e auditoria](#teste-e-auditoria) (2)
-- [Skills de agente para design e motion](#skills-de-agente-para-design-e-motion) (6)
+- [Skills de agente para design e motion](#skills-de-agente-para-design-e-motion) (7)
 - [Dashboards e painéis administrativos](#dashboards-e-painéis-administrativos) (2)
 - [Notas de licença](#notas-de-licença)
 
@@ -254,6 +254,7 @@ Instruções escritas que um agente de código segue. Não são bibliotecas de e
 | [Stageshow](https://github.com/benjitaylor/skills) | A skill stageshow: interface de produto falsa feita em React, como imagens, cards de recurso, bento grids e demos com cursor animado, com ferramentas que filmam o resultado para o agente conferir. | Quando a página precisa mostrar capturas reais, ou quando não pode exibir imitação de produtos reais. Atenção: O arquivo de licença fica dentro da pasta stageshow, não na raiz do repositório. | MIT |
 | [Taste Skill](https://github.com/Leonxlnx/taste-skill) | Uma skill de agente para montar sites de empresa: sorteia paleta, par de fontes e layout de hero conforme o tipo de página e roda um verificador antes de entregar. | Para telas de app ou painéis: o README a descreve como skill para sites de empresa. Atenção: Os scripts pedem Node e um Chrome, Edge ou Chromium instalado; ffmpeg é opcional. | MIT |
 | [antislop](https://github.com/miqdadbadjuber/anti-slop) | Um livro de regras que o agente lê a cada sessão para barrar interface genérica, texto genérico e código com cara de IA: regras em três níveis, mais skills de interface, texto, acessibilidade, layout mobile e comentários de código. | Como guia de estilo: não prescreve cores, fontes nem layouts. Para interface que vai ao ar, o README diz que um DESIGN.md com a direção é obrigatório. | MIT |
+| [Ace Data Cloud Skills (Seedream Image)](https://github.com/AceDataCloud/Skills) | Recupere camadas posicionadas e texto com estilo de um cartaz achatado para continuar a edição. | Quando a arte precisa ficar offline ou você precisa preservar exatamente o arquivo editável original. Atenção: A skill Seedream Image tem código aberto. O processamento de imagens exige uma conta e usa a API hospedada da Ace Data Cloud, cobrada por uso. | Apache 2.0 |
 
 [Voltar ao topo](#top)
 

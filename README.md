@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge-flat.svg"></a>
-  <img alt="entries: 51" src="https://img.shields.io/badge/entries-51-0969da?style=flat">
+  <img alt="entries: 52" src="https://img.shields.io/badge/entries-52-0969da?style=flat">
   <img alt="categories: 12" src="https://img.shields.io/badge/categories-12-0969da?style=flat">
   <a href="LICENSE"><img alt="CC0 1.0" src="https://img.shields.io/badge/licence-CC0--1.0-6e7781?style=flat"></a>
   <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-2da44e?style=flat"></a>
@@ -105,7 +105,7 @@
 - [Editors and canvases](#editors-and-canvases) (4)
 - [Tokens and styling](#tokens-and-styling) (2)
 - [Testing and audits](#testing-and-audits) (2)
-- [Agent skills for design and motion](#agent-skills-for-design-and-motion) (6)
+- [Agent skills for design and motion](#agent-skills-for-design-and-motion) (7)
 - [Dashboards and admin panels](#dashboards-and-admin-panels) (2)
 - [Licence notes](#licence-notes)
 
@@ -254,6 +254,7 @@ Written instructions that a coding agent follows. They are not runtime libraries
 | [Stageshow](https://github.com/benjitaylor/skills) | The stageshow skill: faux product UI built in React as stills, feature cards, bento grids and animated cursor demos, with tools that film the result so the agent can check it. | When the page must show real screenshots, or when you cannot show imitation of real products. Note: The licence file is inside the stageshow folder, not at the repository root. | MIT |
 | [Taste Skill](https://github.com/Leonxlnx/taste-skill) | An agent skill for building company websites: it deals a palette, type pairing and hero layout for the kind of page, then runs a checker before handing the page over. | For app screens or dashboards: its README describes it as a skill for company websites. Note: Its scripts need Node and an installed Chrome, Edge or Chromium; ffmpeg is optional. | MIT |
 | [antislop](https://github.com/miqdadbadjuber/anti-slop) | A rulebook an agent reads every session to stop generic UI, generic copy and AI-shaped code: rules in three tiers, plus skills for UI, copy, accessibility, mobile layout and code comments. | As a style guide: it prescribes no colours, fonts or layouts. For UI work meant to ship, its README says a DESIGN.md with the direction is mandatory. | MIT |
+| [Ace Data Cloud Skills (Seedream Image)](https://github.com/AceDataCloud/Skills) | Recover positioned layers and styled text from a flat poster for follow-up design edits. | When artwork must stay offline or you need exact preservation of the original editable source. Note: The Seedream Image skill is open source. Image processing requires an account and uses the hosted, metered Ace Data Cloud API. | Apache 2.0 |
 
 [Back to top](#top)
 
